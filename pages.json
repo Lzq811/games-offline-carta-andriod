@@ -1,0 +1,54 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/sudoku/index",
+			"style": { "navigationStyle": "custom" }
+		},
+		{
+			"path": "pages/gomoku/index",
+			"style": { "navigationStyle": "custom" }
+		},
+		{
+			"path": "pages/gomoku/game",
+			"style": {
+				"navigationStyle": "custom",
+				"app-plus": { "animationType": "none" }
+			}
+		},
+		{
+			"path": "pages/idiom/levels",
+			"style": {
+				"navigationStyle": "custom",
+				"app-plus": { "animationType": "none" }
+			}
+		},
+		{
+			"path": "pages/idiom/index",
+			"style": {
+				"navigationStyle": "custom",
+				"app-plus": { "animationType": "none" }
+			}
+		},
+		{
+			"path": "pages/game/index",
+			"style": {
+				"navigationStyle": "custom",
+				"app-plus": {
+					"animationType": "none"
+				}
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "选择游戏",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#FFFFFF"
+	}
+}
